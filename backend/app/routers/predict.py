@@ -15,4 +15,5 @@ router = APIRouter(tags=["prediccion"], dependencies=[Depends(verificar_api_key)
 )
 def predict(entrada: SocioEntrada) -> PrediccionSalida:
     # TODO C4
-    pass
+    payload = cargar_modelo()
+    return predecir(entrada, payload)
