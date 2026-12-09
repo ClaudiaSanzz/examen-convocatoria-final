@@ -76,5 +76,19 @@ uv run --no-project python scripts/nota.py
 ```
 
 ```
-(pega aquí la tabla final)
+Ejecutando tests del backend...
+
+Bloque                          Tests       Puntos
+A - Proyecto y entorno           5/5      1.50 / 1.5
+B - Datos y preprocesado        13/13     2.50 / 2.5
+C - Contrato, modelo y API      33/33     3.50 / 3.5
+
+D - Despliegue con Docker Compose
+  [ ] Backend en contenedor responde en :8000/health (0.75)
+  [ ] POST /predict: 200 con la clave de .env y 401 sin ella (0.75)
+  [ ] Frontend en contenedor responde en :8501 (0.5)
+  [ ] El frontend llega al backend por la red de compose (0.5)
+D - Despliegue                            0.00 / 2.5
+
+NOTA ORIENTATIVA                          7.50 / 10
 ```
